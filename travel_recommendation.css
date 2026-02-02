@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font: 1.5rem, Nunito, sans-serif;
+    background: url("pexels-yaroslav-shuraev-4763809.jpg") no-repeat center / cover;
+}
+
+h1 {
+    margin: 0;
+    text-align: left;
+    color: aliceblue;
+}
+
+.navigation {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    font-weight: bolder;
+}
+
+nav {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 0.5rem;
+    border-bottom: 2px solid #0f0f0f;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav:hover {
+    background-color: transparent;
+}
+
+#main {
+    display: flex;
+    margin-top: 10rem;
+    padding: 0;;
+}
+
+#explore {
+    position: center;
+    color: aliceblue;
+    margin-left: 2rem;
+    font-size: 1.2rem;
+    display: flex;
+    flex-direction: column;
+}
+
