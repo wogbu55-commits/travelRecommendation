@@ -90,6 +90,7 @@ function displayResults(countries, temples, beaches, searchInput) {
         countries.forEach(function(city) {
             resultHTML += '<div class="result-card">';
             resultHTML += '<h4>' + city.name + '</h4>';
+            resultHTML += '<img src="' + city.imageUrl + '" alt="' + city.name + '">';
             resultHTML += '<p>' + city.description + '</p>';
             resultHTML += '</div>';
         });
@@ -100,6 +101,7 @@ function displayResults(countries, temples, beaches, searchInput) {
         temples.forEach(function(temple) {
             resultHTML += '<div class="result-card">';
             resultHTML += '<h4>' + temple.name + '</h4>';
+            resultHTML += '<img src="' + temple.imageUrl + '" alt="' + temple.name + '">';
             resultHTML += '<p>' + temple.description + '</p>';
             resultHTML += '</div>';
         });
@@ -110,6 +112,7 @@ function displayResults(countries, temples, beaches, searchInput) {
         beaches.forEach(function(beach) {
             resultHTML += '<div class="result-card">';
             resultHTML += '<h4>' + beach.name + '</h4>';
+            resultHTML += '<img src="' + beach.imageUrl + '" alt="' + beach.name + '">';
             resultHTML += '<p>' + beach.description + '</p>';
             resultHTML += '</div>';
         });
